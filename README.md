@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"If you let your head get too big, it'll break your neck."</i> — <b>Elvis Presley</b></p>
+<p align="center"><i>"Nothing you do is going to matter that much in the long run. Don't take yourself so seriously."</i> — <b>Naval Ravikant</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
