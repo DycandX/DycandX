@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"Always turn a negative situation into a positive situation."</i> — <b>Michael Jordan</b></p>
+<p align="center"><i>"To earn more you must learn more."</i> — <b>Brian Tracy</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
