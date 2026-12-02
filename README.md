@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"Be truthful about your emotions, and use your mind and emotions in your favor, not against yourself."</i> — <b>Robert Kiyosaki</b></p>
+<p align="center"><i>"All problems are interpersonal relationship problems."</i> — <b>Alfred Adler</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
