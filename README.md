@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"All problems are interpersonal relationship problems."</i> — <b>Alfred Adler</b></p>
+<p align="center"><i>"If a thing is worth doing, it is worth doing badly."</i> — <b>Gilbert Chesterton</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
