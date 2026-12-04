@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"If a thing is worth doing, it is worth doing badly."</i> — <b>Gilbert Chesterton</b></p>
+<p align="center"><i>"Success is a poor teacher."</i> — <b>Robert Kiyosaki</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
