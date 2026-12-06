@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"Optimism, when applied to your life, develops strength and peace within you."</i> — <b>Norman Vincent Peale</b></p>
+<p align="center"><i>"Talk is cheap. Show me the code."</i> — <b>Linus Torvalds</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
