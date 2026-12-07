@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"Talk is cheap. Show me the code."</i> — <b>Linus Torvalds</b></p>
+<p align="center"><i>"Programs must be written for people to read, and only secondarily for machines to execute."</i> — <b>Harold Abelson</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
