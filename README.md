@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"Programs must be written for people to read, and only secondarily for machines to execute."</i> — <b>Harold Abelson</b></p>
+<p align="center"><i>"Time you enjoy wasting, was not wasted."</i> — <b>John Lennon</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
