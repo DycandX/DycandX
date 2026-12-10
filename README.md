@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"Start the day with love, spend the day with love, fill the day with love and end the day with love."</i> — <b>Sathya Sai Baba</b></p>
+<p align="center"><i>"What you become is far more important than what you get."</i> — <b>Jim Rohn</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
