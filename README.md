@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"What you become is far more important than what you get."</i> — <b>Jim Rohn</b></p>
+<p align="center"><i>"Many roads lead to the path, but basically there are only two: reason and practice."</i> — <b>Bodhidharma</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
