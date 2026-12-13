@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"I believe that potential is unlimited - success depends on daring to act on dreams."</i> — <b>Estee Lauder</b></p>
+<p align="center"><i>"Allow motion to equal emotion."</i> — <b>Elbert Hubbard</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
