@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"Allow motion to equal emotion."</i> — <b>Elbert Hubbard</b></p>
+<p align="center"><i>"There is no significance in life without struggle."</i> — <b>Lolly Daskal</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
