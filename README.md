@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"Life can only be understood backwards; but it must be lived forwards."</i> — <b>Soren Kierkegaard</b></p>
+<p align="center"><i>"It is useless to meet revenge with revenge; it will heal nothing."</i> — <b>J.R.R. Tolkien</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
