@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"There are no ordinary moments."</i> — <b>Dan Millman</b></p>
+<p align="center"><i>"The size of your success is measured by the strength of your desire; the size of your dream; and how you handle disappointment along the way."</i> — <b>Robert Kiyosaki</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
