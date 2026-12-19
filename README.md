@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"The size of your success is measured by the strength of your desire; the size of your dream; and how you handle disappointment along the way."</i> — <b>Robert Kiyosaki</b></p>
+<p align="center"><i>"The only real security that a man can have in this world is a reserve of knowledge, experience and ability."</i> — <b>Henry Ford</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
