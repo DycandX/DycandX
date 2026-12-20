@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"The only real security that a man can have in this world is a reserve of knowledge, experience and ability."</i> — <b>Henry Ford</b></p>
+<p align="center"><i>"Wishing to be friends is quick work, but friendship is a slow ripening fruit."</i> — <b>Aristotle</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
