@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"One of the really tough things is figuring out what questions to ask. Once you figure out the question, then the answer is relatively easy."</i> — <b>Elon Musk</b></p>
+<p align="center"><i>"Luck is what happens when preparation meets opportunity."</i> — <b>Seneca</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
