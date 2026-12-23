@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"Luck is what happens when preparation meets opportunity."</i> — <b>Seneca</b></p>
+<p align="center"><i>"If you don't break your ropes while you're alive, do you think ghosts will do it after?"</i> — <b>Kabir</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
