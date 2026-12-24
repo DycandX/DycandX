@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"If you don't break your ropes while you're alive, do you think ghosts will do it after?"</i> — <b>Kabir</b></p>
+<p align="center"><i>"The power to make and break habits and learning how to do that is really important."</i> — <b>Naval Ravikant</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
