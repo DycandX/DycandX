@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"The power to make and break habits and learning how to do that is really important."</i> — <b>Naval Ravikant</b></p>
+<p align="center"><i>"A warrior does not give up what he loves, he finds the love in what he does."</i> — <b>Dan Millman</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
