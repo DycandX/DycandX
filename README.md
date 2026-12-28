@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"Selfishness and greed, individual or national, cause most of our troubles."</i> — <b>Harry S. Truman</b></p>
+<p align="center"><i>"Nature loves to hide."</i> — <b>Heraclitus</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
