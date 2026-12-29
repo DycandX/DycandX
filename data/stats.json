@@ -1,5 +1,5 @@
 {
-  "age": "22 years, 8 months, 0 days",
+  "age": "22 years, 8 months, 1 day",
   "os": "Windows 11, Ubuntu",
   "host": "OMEN 15",
   "kernel": "Fullstack Dev, Backend, AL/ML",
@@ -15,10 +15,10 @@
   "discord": "dycandx",
   "repos": 51,
   "stars": 28,
-  "commits": 2304,
+  "commits": 2372,
   "followers": 5,
   "contributions": 56,
-  "loc_add": "6,094,061",
-  "loc_del": "4,114,619",
-  "loc_total": "1,979,442"
+  "loc_add": "6,144,160",
+  "loc_del": "4,121,852",
+  "loc_total": "2,022,308"
 }

@@ -1,20 +1,20 @@
 {
   "username": "DycandX",
-  "generated_at": "2026-12-28T21:43:30Z",
-  "lifetime_contributions": 2436,
+  "generated_at": "2026-12-29T21:43:18Z",
+  "lifetime_contributions": 2504,
   "range": {
     "start": "2022-01-01",
     "end": "2026-12-31"
   },
   "current_streak": {
-    "length": 174,
-    "start": "2026-07-08",
-    "end": "2026-12-28"
-  },
-  "longest_streak": {
     "length": 175,
     "start": "2026-07-08",
     "end": "2026-12-29"
+  },
+  "longest_streak": {
+    "length": 176,
+    "start": "2026-07-08",
+    "end": "2026-12-30"
   },
   "best_day": {
     "date": "2026-07-11",
@@ -23,7 +23,7 @@
   "years": [
     {
       "year": 2026,
-      "total": 2037,
+      "total": 2105,
       "days": [
         {
           "date": "2026-01-01",
@@ -1471,15 +1471,15 @@
         },
         {
           "date": "2026-12-28",
-          "count": 33
+          "count": 34
         },
         {
           "date": "2026-12-29",
-          "count": 1
+          "count": 30
         },
         {
           "date": "2026-12-30",
-          "count": 0
+          "count": 38
         },
         {
           "date": "2026-12-31",

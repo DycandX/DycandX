@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"Nature loves to hide."</i> — <b>Heraclitus</b></p>
+<p align="center"><i>"Judge a man by his questions rather than his answers."</i> — <b>Voltaire</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
