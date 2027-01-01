@@ -18,7 +18,7 @@
 <br>
 
 <!-- QUOTE_START -->
-<p align="center"><i>"If you want to be successful, you have to jump, there's no way around it."</i> — <b>Steve Harvey</b></p>
+<p align="center"><i>"The pursuit of mastery bears gifts."</i> — <b>Gary Keller</b></p>
 <!-- QUOTE_END -->
 
 <img src="./contrib-heatmap.svg" width="860" alt="DycandX — contribution graph" />
